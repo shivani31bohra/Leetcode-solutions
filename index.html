@@ -1,1 +1,332 @@
-index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shivani_Bohra — Auto-Sync LeetCode Dashboard</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --panel: #161b22;
+      --panel-2: #1f2630;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --java: #f0883e;
+      --sql: #79c0ff;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .container { max-width: 1020px; margin: 0 auto; padding: 28px 20px 60px; }
+
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between;
+      align-items: center; gap: 12px; margin-bottom: 24px;
+    }
+    h1 { margin: 0; font-size: 1.7rem; }
+    .subtitle { color: var(--muted); font-size: 0.95rem; }
+
+    .repo-link {
+      color: var(--text); background: var(--panel); border: 1px solid var(--border);
+      padding: 8px 14px; border-radius: 8px; text-decoration: none; font-size: 0.9rem;
+    }
+    .repo-link:hover { border-color: var(--accent); }
+
+    section {
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 12px; padding: 20px; margin-bottom: 20px;
+    }
+    section h2 { margin: 0 0 14px; font-size: 1.15rem; }
+
+    .stats-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px;
+    }
+    .stat-card {
+      background: var(--panel-2); border: 1px solid var(--border);
+      border-radius: 10px; padding: 14px;
+    }
+    .stat-label { color: var(--muted); font-size: 0.85rem; }
+    .stat-value { font-size: 1.6rem; font-weight: 700; margin: 4px 0; }
+
+    .heatmap-wrap { overflow-x: auto; padding-bottom: 6px; }
+    .heatmap-grid {
+      display: grid; grid-template-columns: repeat(36, 14px);
+      gap: 4px; width: max-content;
+    }
+    .cell {
+      width: 14px; height: 14px; border-radius: 3px; background: #21262d;
+      cursor: pointer; transition: transform 0.12s ease;
+    }
+    .cell:hover { transform: scale(1.25); outline: 1px solid var(--text); }
+    .l1 { background: #0e4429; }
+    .l2 { background: #006d32; }
+    .l3 { background: #26a641; }
+    .l4 { background: #39d353; }
+
+    .heatmap-footer {
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 10px; margin-top: 12px; color: var(--muted); font-size: 0.88rem;
+    }
+    .tooltip-box {
+      color: var(--text); background: var(--panel-2);
+      border: 1px solid var(--border); padding: 4px 10px; border-radius: 6px;
+    }
+
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+    .btn {
+      background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+      padding: 7px 14px; border-radius: 8px; cursor: pointer; font-size: 0.9rem;
+    }
+    .btn.active {
+      background: var(--accent); color: #06101c; border-color: var(--accent); font-weight: 600;
+    }
+    input[type="search"] {
+      flex: 1; min-width: 200px; background: var(--panel-2); color: var(--text);
+      border: 1px solid var(--border); padding: 7px 12px; border-radius: 8px; font-size: 0.9rem;
+    }
+
+    table { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; }
+
+    .badge {
+      display: inline-block; padding: 2px 9px; border-radius: 999px;
+      font-size: 0.78rem; font-weight: 600;
+    }
+    .lang-Java { background: rgba(240, 136, 62, 0.16); color: var(--java); }
+    .lang-SQL { background: rgba(121, 192, 255, 0.16); color: var(--sql); }
+    .lang-Other { background: rgba(139, 148, 158, 0.16); color: var(--muted); }
+
+    td a { color: var(--accent); text-decoration: none; }
+    td a:hover { text-decoration: underline; }
+    .readme-card img { max-width: 100%; border-radius: 8px; margin-top: 10px; }
+    .status { font-size: 0.85rem; color: var(--muted); margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>LeetCode Interactive Dashboard</h1>
+        <div class="subtitle">@Shivani_Bohra • Auto-synced from GitHub</div>
+      </div>
+      <a class="repo-link" href="https://github.com/shivani31bohra/Leetcode-solutions" target="_blank" rel="noreferrer">
+        Open GitHub Repo ↗
+      </a>
+    </header>
+
+    <section id="progress">
+      <h2>1. Progress</h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-label">Synced Folders</div>
+          <div class="stat-value" id="totalCount">...</div>
+          <div class="subtitle">Auto-loaded from repo</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Java (DSA)</div>
+          <div class="stat-value" style="color: var(--java);" id="javaCount">...</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">SQL (Database)</div>
+          <div class="stat-value" style="color: var(--sql);" id="sqlCount">...</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="heatmap">
+      <h2>2. Attempted Question Heatmap (Real GitHub Activity)</h2>
+      <div class="heatmap-wrap">
+        <div class="heatmap-grid" id="heatmapGrid"></div>
+      </div>
+      <div class="heatmap-footer">
+        <div class="tooltip-box" id="heatmapTooltip">Hover over any square to inspect commits</div>
+        <div>Less ⬛ 🟩 🟩 🟩 🟩 More</div>
+      </div>
+    </section>
+
+    <section id="questions">
+      <h2>3. Solved Questions by Language</h2>
+      <div class="status" id="loadStatus">Fetching latest folders from GitHub...</div>
+      <div class="controls">
+        <button class="btn active" data-lang="ALL">All</button>
+        <button class="btn" data-lang="Java">Java</button>
+        <button class="btn" data-lang="SQL">SQL</button>
+        <input type="search" id="searchInput" placeholder="Search problem number or title..." />
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Problem</th>
+            <th>Language</th>
+            <th>Folder</th>
+          </tr>
+        </thead>
+        <tbody id="questionsBody"></tbody>
+      </table>
+    </section>
+
+    <section id="readme" class="readme-card">
+      <h2>4. README &amp; Live LeetCode Card</h2>
+      <p class="subtitle">Daily LeetCode practice solutions synced via LeetHub.</p>
+      <img
+        src="https://leetcard.jacoblin.cool/Shivani_Bohra?theme=dark&font=Karma&ext=heatmap"
+        alt="Shivani_Bohra LeetCode Card"
+      />
+    </section>
+  </div>
+
+  <script>
+    const OWNER = "shivani31bohra";
+    const REPO = "Leetcode-solutions";
+    const BRANCH = "main";
+    const REPO_TREE_BASE = `https://github.com/${OWNER}/${REPO}/tree/${BRANCH}/`;
+
+    let problems = [];
+    let activeLang = "ALL";
+
+    const tbody = document.getElementById("questionsBody");
+    const statusEl = document.getElementById("loadStatus");
+    const searchInput = document.getElementById("searchInput");
+
+    function formatTitle(slug) {
+      return slug
+        .replace(/^\d+-/, "")
+        .split("-")
+        .map(w => w.charAt(0).toUpperCase() + w.slice(1))
+        .join(" ");
+    }
+
+    function detectLanguage(files) {
+      if (files.some(f => f.endsWith(".java"))) return "Java";
+      if (files.some(f => f.endsWith(".sql"))) return "SQL";
+      return "Other";
+    }
+
+    async function loadRepoData() {
+      try {
+        const treeRes = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/git/trees/${BRANCH}?recursive=1`);
+        if (!treeRes.ok) throw new Error("GitHub API rate limit or repo error");
+        const treeData = await treeRes.json();
+
+        const folderMap = new Map();
+
+        for (const item of treeData.tree) {
+          if (item.type !== "blob") continue;
+          const match = item.path.match(/^(?:java\/|sql\/)?(\d{4}-[^/]+)\/(.+)$/);
+          if (!match) continue;
+
+          const folderName = match[1];
+          const fileName = match[2];
+          const fullFolderPath = item.path.slice(0, item.path.lastIndexOf("/"));
+
+          if (!folderMap.has(fullFolderPath)) {
+            folderMap.set(fullFolderPath, {
+              id: folderName.slice(0, 4),
+              title: formatTitle(folderName),
+              folder: fullFolderPath,
+              files: []
+            });
+          }
+          folderMap.get(fullFolderPath).files.push(fileName);
+        }
+
+        problems = Array.from(folderMap.values())
+          .map(p => ({ ...p, lang: detectLanguage(p.files) }))
+          .sort((a, b) => a.id.localeCompare(b.id));
+
+        document.getElementById("totalCount").textContent = problems.length;
+        document.getElementById("javaCount").textContent = problems.filter(p => p.lang === "Java").length;
+        document.getElementById("sqlCount").textContent = problems.filter(p => p.lang === "SQL").length;
+        statusEl.textContent = `Auto-synced ${problems.length} problems from GitHub.`;
+        renderTable();
+
+        const commitsRes = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/commits?per_page=100`);
+        if (commitsRes.ok) {
+          const commits = await commitsRes.json();
+          const countsByDate = {};
+          commits.forEach(c => {
+            const date = c.commit.author.date.slice(0, 10);
+            countsByDate[date] = (countsByDate[date] || 0) + 1;
+          });
+          renderHeatmap(countsByDate);
+        }
+      } catch (err) {
+        statusEl.textContent = "Could not load live data (API limit). Refresh in a minute.";
+        console.error(err);
+      }
+    }
+
+    function renderHeatmap(countsByDate) {
+      const grid = document.getElementById("heatmapGrid");
+      const tooltip = document.getElementById("heatmapTooltip");
+      grid.innerHTML = "";
+      const totalCells = 36 * 7;
+      const endDate = new Date();
+      const startDate = new Date();
+      startDate.setDate(endDate.getDate() - (totalCells - 1));
+
+      for (let i = 0; i < totalCells; i++) {
+        const d = new Date(startDate);
+        d.setDate(startDate.getDate() + i);
+        const iso = d.toISOString().slice(0, 10);
+        const count = countsByDate[iso] || 0;
+
+        let level = 0;
+        if (count >= 4) level = 4;
+        else if (count === 3) level = 3;
+        else if (count === 2) level = 2;
+        else if (count === 1) level = 1;
+
+        const cell = document.createElement("div");
+        cell.className = `cell${level ? " l" + level : ""}`;
+        cell.addEventListener("mouseenter", () => {
+          tooltip.textContent = `${iso}: ${count} commit${count === 1 ? "" : "s"}`;
+        });
+        grid.appendChild(cell);
+      }
+    }
+
+    function renderTable() {
+      const q = searchInput.value.trim().toLowerCase();
+      const rows = problems.filter(p => {
+        const matchLang = activeLang === "ALL" || p.lang === activeLang;
+        const matchQuery = !q || p.id.includes(q) || p.title.toLowerCase().includes(q) || p.folder.toLowerCase().includes(q);
+        return matchLang && matchQuery;
+      });
+
+      tbody.innerHTML = rows.map(p => `
+        <tr>
+          <td>${p.id}</td>
+          <td>${p.title}</td>
+          <td><span class="badge lang-${p.lang}">${p.lang}</span></td>
+          <td><a href="${REPO_TREE_BASE}${encodeURI(p.folder)}" target="_blank" rel="noreferrer">${p.folder}</a></td>
+        </tr>
+      `).join("") || `<tr><td colspan="4" class="subtitle">No matching problems found.</td></tr>`;
+    }
+
+    document.querySelectorAll(".btn[data-lang]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".btn[data-lang]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeLang = btn.dataset.lang;
+        renderTable();
+      });
+    });
+
+    searchInput.addEventListener("input", renderTable);
+    loadRepoData();
+  </script>
+</body>
+</html>
