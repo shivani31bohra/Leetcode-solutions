@@ -1,46 +1,51 @@
 # Leetcode-solutions
 
-> My daily LeetCode practice solutions with problem descriptions and time/space complexity analysis, automatically synced via [LeetHub](https://github.com/QasimWani/LeetHub).
-
-![Language](https://img.shields.io/badge/Language-Java-orange)
+![Language](https://img.shields.io/badge/Language-Java%20%26%20SQL-blue)
 ![Auto-Sync](https://img.shields.io/badge/Auto--Sync-LeetHub-brightgreen)
-![Problems](https://img.shields.io/badge/Problems-22%2B-blue)
 
-## Live LeetCode Progress
+## 1. Live Progress & Heatmap
+<!-- Replace the URL below with your current LeetCard / heatmap image URL from your existing README -->
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/Shivani_Bohra?theme=dark&font=Karma&ext=heatmap" alt="Shivani_Bohra LeetCode Stats & Heatmap" />
+</p>
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/Shivani_Bohra?theme=dark&font=Karma&ext=heatmap)
+## 2. Solved Questions by Language
 
-## Progress Overview
+<details open>
+<summary><b>☕ Java (DSA)</b></summary>
 
-| Category | Solved | Notes |
-| :--- | :---: | :--- |
-| Easy | 18 | — |
-| Medium | 4 | `0002-add-two-numbers` |
-| Hard | 0 | — |
+| # | Problem | Difficulty | Folder |
+|---|---------|------------|--------|
+| 0002 | Add Two Numbers | Medium | `java/0002-add-two-numbers` |
+| 0189 | Rotate Array | Medium | `0189-rotate-array` |
+
+</details>
+
+<details open>
+<summary><b>🗄️ SQL (Database)</b></summary>
+
+| # | Problem | Difficulty | Folder |
+|---|---------|------------|--------|
+| 0175 | Combine Two Tables | Easy | `0175-combine-two-tables` |
+| 0181 | Employees Earning More Than Their Managers | Easy | `0181-employees-earning-more-than-their-managers` |
+| 0584 | Find Customer Referee | Easy | `0584-find-customer-referee` |
+| 0620 | Not Boring Movies | Easy | `0620-not-boring-movies` |
+| 1757 | Recyclable and Low Fat Products | Easy | `sql/1757-recyclable-and-low-fat-products` |
+
+</details>
+
+## 3. Progress Overview
+
+| Category | Solved |
+|----------|--------|
+| Easy | 25 |
+| Medium | 5 |
+| Hard | 0 |
 
 ---
-*Automatically synced via LeetHub*
 
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Database
-|  |
-| ------- |
-| [0175-combine-two-tables](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0175-combine-two-tables) |
-| [0181-employees-earning-more-than-their-managers](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0181-employees-earning-more-than-their-managers) |
-| [0584-find-customer-referee](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0584-find-customer-referee) |
-| [0620-not-boring-movies](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0620-not-boring-movies) |
-| [1757-recyclable-and-low-fat-products](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/1757-recyclable-and-low-fat-products) |
-## Array
-|  |
-| ------- |
-| [0189-rotate-array](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0189-rotate-array) |
-## Math
-|  |
-| ------- |
-| [0189-rotate-array](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0189-rotate-array) |
-## Two Pointers
-|  |
-| ------- |
-| [0189-rotate-array](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0189-rotate-array) |
-<!---LeetCode Topics End-->
+## 4. About This Repository (README)
+My daily LeetCode practice solutions with problem descriptions and time/space complexity analysis, automatically synced via **LeetHub**.
+
+### LeetCode Topics
+*(Keep your auto-generated LeetHub Topics table below this line)*
