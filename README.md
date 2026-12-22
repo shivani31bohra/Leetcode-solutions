@@ -20,3 +20,11 @@
 
 ---
 *Automatically synced via LeetHub*
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/1757-recyclable-and-low-fat-products) |
+<!---LeetCode Topics End-->
