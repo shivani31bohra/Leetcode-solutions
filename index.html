@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shivani_Bohra — Auto-Sync LeetCode Dashboard</title>
+  <title>Shivani_Bohra — Month-Wise LeetCode Dashboard</title>
   <style>
     :root {
       --bg: #0d1117;
@@ -26,14 +26,14 @@
       line-height: 1.5;
     }
 
-    .container { max-width: 1020px; margin: 0 auto; padding: 28px 20px 60px; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 28px 20px 60px; }
 
     header {
       display: flex; flex-wrap: wrap; justify-content: space-between;
-      align-items: center; gap: 12px; margin-bottom: 24px;
+      align-items: center; gap: 12px; margin-bottom: 22px;
     }
-    h1 { margin: 0; font-size: 1.7rem; }
-    .subtitle { color: var(--muted); font-size: 0.95rem; }
+    h1 { margin: 0; font-size: 1.65rem; }
+    .subtitle { color: var(--muted); font-size: 0.92rem; }
 
     .repo-link {
       color: var(--text); background: var(--panel); border: 1px solid var(--border);
@@ -48,25 +48,35 @@
     section h2 { margin: 0 0 14px; font-size: 1.15rem; }
 
     .stats-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px;
     }
     .stat-card {
       background: var(--panel-2); border: 1px solid var(--border);
       border-radius: 10px; padding: 14px;
     }
-    .stat-label { color: var(--muted); font-size: 0.85rem; }
-    .stat-value { font-size: 1.6rem; font-weight: 700; margin: 4px 0; }
+    .stat-label { color: var(--muted); font-size: 0.84rem; }
+    .stat-value { font-size: 1.55rem; font-weight: 700; margin-top: 4px; }
 
-    .heatmap-wrap { overflow-x: auto; padding-bottom: 6px; }
-    .heatmap-grid {
-      display: grid; grid-template-columns: repeat(36, 14px);
-      gap: 4px; width: max-content;
+    .months-row {
+      display: flex; gap: 14px; overflow-x: auto; padding-bottom: 8px;
+    }
+    .month-box {
+      background: var(--panel-2); border: 1px solid var(--border);
+      border-radius: 10px; padding: 12px; min-width: 170px; flex-shrink: 0;
+    }
+    .month-title {
+      font-size: 0.88rem; font-weight: 600; margin-bottom: 8px;
+      display: flex; justify-content: space-between; gap: 8px;
+    }
+    .month-count { color: var(--muted); font-weight: 500; font-size: 0.8rem; }
+    .month-grid {
+      display: grid; grid-template-columns: repeat(7, 15px); gap: 4px;
     }
     .cell {
-      width: 14px; height: 14px; border-radius: 3px; background: #21262d;
+      width: 15px; height: 15px; border-radius: 3px; background: #21262d;
       cursor: pointer; transition: transform 0.12s ease;
     }
-    .cell:hover { transform: scale(1.25); outline: 1px solid var(--text); }
+    .cell:hover { transform: scale(1.2); outline: 1px solid var(--text); }
     .l1 { background: #0e4429; }
     .l2 { background: #006d32; }
     .l3 { background: #26a641; }
@@ -82,19 +92,17 @@
     }
 
     .controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
-    .btn {
+    .btn, select, input[type="search"] {
       background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
-      padding: 7px 14px; border-radius: 8px; cursor: pointer; font-size: 0.9rem;
+      padding: 7px 12px; border-radius: 8px; font-size: 0.9rem;
     }
+    .btn { cursor: pointer; }
     .btn.active {
       background: var(--accent); color: #06101c; border-color: var(--accent); font-weight: 600;
     }
-    input[type="search"] {
-      flex: 1; min-width: 200px; background: var(--panel-2); color: var(--text);
-      border: 1px solid var(--border); padding: 7px 12px; border-radius: 8px; font-size: 0.9rem;
-    }
+    input[type="search"] { flex: 1; min-width: 210px; }
 
-    table { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
     th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
     th { color: var(--muted); font-weight: 600; }
 
@@ -108,15 +116,15 @@
 
     td a { color: var(--accent); text-decoration: none; }
     td a:hover { text-decoration: underline; }
-    .readme-card img { max-width: 100%; border-radius: 8px; margin-top: 10px; }
     .status { font-size: 0.85rem; color: var(--muted); margin-bottom: 10px; }
+    .readme-card img { max-width: 100%; border-radius: 8px; margin-top: 8px; }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
       <div>
-        <h1>LeetCode Interactive Dashboard</h1>
+        <h1>LeetCode Month-Wise Dashboard</h1>
         <div class="subtitle">@Shivani_Bohra • Auto-synced from GitHub</div>
       </div>
       <a class="repo-link" href="https://github.com/shivani31bohra/Leetcode-solutions" target="_blank" rel="noreferrer">
@@ -128,9 +136,8 @@
       <h2>1. Progress</h2>
       <div class="stats-grid">
         <div class="stat-card">
-          <div class="stat-label">Synced Folders</div>
+          <div class="stat-label">Total Synced</div>
           <div class="stat-value" id="totalCount">...</div>
-          <div class="subtitle">Auto-loaded from repo</div>
         </div>
         <div class="stat-card">
           <div class="stat-label">Java (DSA)</div>
@@ -140,33 +147,42 @@
           <div class="stat-label">SQL (Database)</div>
           <div class="stat-value" style="color: var(--sql);" id="sqlCount">...</div>
         </div>
+        <div class="stat-card">
+          <div class="stat-label">Active Months</div>
+          <div class="stat-value" id="monthCount">...</div>
+        </div>
       </div>
     </section>
 
     <section id="heatmap">
-      <h2>2. Attempted Question Heatmap (Real GitHub Activity)</h2>
-      <div class="heatmap-wrap">
-        <div class="heatmap-grid" id="heatmapGrid"></div>
-      </div>
+      <h2>2. Month-Wise Heatmap (Auto New Year Ready)</h2>
+      <div class="months-row" id="monthsRow"></div>
       <div class="heatmap-footer">
-        <div class="tooltip-box" id="heatmapTooltip">Hover over any square to inspect commits</div>
+        <div class="tooltip-box" id="heatmapTooltip">Hover over any day square to see date &amp; commits</div>
         <div>Less ⬛ 🟩 🟩 🟩 🟩 More</div>
       </div>
     </section>
 
     <section id="questions">
-      <h2>3. Solved Questions by Language</h2>
-      <div class="status" id="loadStatus">Fetching latest folders from GitHub...</div>
+      <h2>3. Month-Wise Solved Questions</h2>
+      <div class="status" id="loadStatus">Syncing folders and commit months from GitHub...</div>
       <div class="controls">
         <button class="btn active" data-lang="ALL">All</button>
         <button class="btn" data-lang="Java">Java</button>
         <button class="btn" data-lang="SQL">SQL</button>
-        <input type="search" id="searchInput" placeholder="Search problem number or title..." />
+        <select id="yearSelect">
+          <option value="ALL">All Years</option>
+        </select>
+        <select id="monthSelect">
+          <option value="ALL">All Months</option>
+        </select>
+        <input type="search" id="searchInput" placeholder="Search problem #, title, year, or month..." />
       </div>
 
       <table>
         <thead>
           <tr>
+            <th>Month</th>
             <th>#</th>
             <th>Problem</th>
             <th>Language</th>
@@ -178,8 +194,7 @@
     </section>
 
     <section id="readme" class="readme-card">
-      <h2>4. README &amp; Live LeetCode Card</h2>
-      <p class="subtitle">Daily LeetCode practice solutions synced via LeetHub.</p>
+      <h2>4. Live LeetCode Card (Last)</h2>
       <img
         src="https://leetcard.jacoblin.cool/Shivani_Bohra?theme=dark&font=Karma&ext=heatmap"
         alt="Shivani_Bohra LeetCode Card"
@@ -195,10 +210,15 @@
 
     let problems = [];
     let activeLang = "ALL";
+    let activeYear = "ALL";
+    let activeMonth = "ALL";
 
     const tbody = document.getElementById("questionsBody");
     const statusEl = document.getElementById("loadStatus");
     const searchInput = document.getElementById("searchInput");
+    const yearSelect = document.getElementById("yearSelect");
+    const monthSelect = document.getElementById("monthSelect");
+    const tooltip = document.getElementById("heatmapTooltip");
 
     function formatTitle(slug) {
       return slug
@@ -214,14 +234,44 @@
       return "Other";
     }
 
-    async function loadRepoData() {
+    function monthLabel(ym) {
+      const [y, m] = ym.split("-").map(Number);
+      const d = new Date(y, (m || 1) - 1, 1);
+      return d.toLocaleString("en-US", { month: "short", year: "numeric" });
+    }
+
+    async function loadData() {
       try {
-        const treeRes = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/git/trees/${BRANCH}?recursive=1`);
-        if (!treeRes.ok) throw new Error("GitHub API rate limit or repo error");
+        const now = new Date();
+        const fallbackYm = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}`;
+
+        const [treeRes, commitsRes] = await Promise.all([
+          fetch(`https://api.github.com/repos/${OWNER}/${REPO}/git/trees/${BRANCH}?recursive=1`),
+          fetch(`https://api.github.com/repos/${OWNER}/${REPO}/commits?per_page=100`)
+        ]);
+
+        if (!treeRes.ok) throw new Error("Tree API error");
         const treeData = await treeRes.json();
 
-        const folderMap = new Map();
+        const countsByDate = {};
+        const folderMonthMap = new Map();
 
+        if (commitsRes.ok) {
+          const commits = await commitsRes.json();
+          for (const c of commits) {
+            const isoDate = c.commit.author.date.slice(0, 10);
+            const ym = isoDate.slice(0, 7);
+            countsByDate[isoDate] = (countsByDate[isoDate] || 0) + 1;
+
+            const msg = c.commit.message || "";
+            const folderMatch = msg.match(/((?:java\/|sql\/)?\d{4}-[^\s]+)/i);
+            if (folderMatch && !folderMonthMap.has(folderMatch[1])) {
+              folderMonthMap.set(folderMatch[1], ym);
+            }
+          }
+        }
+
+        const folderMap = new Map();
         for (const item of treeData.tree) {
           if (item.type !== "blob") continue;
           const match = item.path.match(/^(?:java\/|sql\/)?(\d{4}-[^/]+)\/(.+)$/);
@@ -236,6 +286,7 @@
               id: folderName.slice(0, 4),
               title: formatTitle(folderName),
               folder: fullFolderPath,
+              month: folderMonthMap.get(fullFolderPath) || fallbackYm,
               files: []
             });
           }
@@ -244,57 +295,89 @@
 
         problems = Array.from(folderMap.values())
           .map(p => ({ ...p, lang: detectLanguage(p.files) }))
-          .sort((a, b) => a.id.localeCompare(b.id));
+          .sort((a, b) => b.month.localeCompare(a.month) || a.id.localeCompare(b.id));
+
+        const years = Array.from(new Set(problems.map(p => p.month.slice(0, 4)))).sort().reverse();
+        yearSelect.innerHTML = `<option value="ALL">All Years</option>` +
+          years.map(y => `<option value="${y}">${y}</option>`).join("");
+
+        rebuildMonthDropdown();
 
         document.getElementById("totalCount").textContent = problems.length;
         document.getElementById("javaCount").textContent = problems.filter(p => p.lang === "Java").length;
         document.getElementById("sqlCount").textContent = problems.filter(p => p.lang === "SQL").length;
-        statusEl.textContent = `Auto-synced ${problems.length} problems from GitHub.`;
-        renderTable();
+        document.getElementById("monthCount").textContent = new Set(problems.map(p => p.month)).size;
+        statusEl.textContent = `Auto-synced ${problems.length} problems (${now.getFullYear()} ready).`;
 
-        const commitsRes = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/commits?per_page=100`);
-        if (commitsRes.ok) {
-          const commits = await commitsRes.json();
-          const countsByDate = {};
-          commits.forEach(c => {
-            const date = c.commit.author.date.slice(0, 10);
-            countsByDate[date] = (countsByDate[date] || 0) + 1;
-          });
-          renderHeatmap(countsByDate);
-        }
+        renderMonthHeatmap(countsByDate);
+        renderTable();
       } catch (err) {
-        statusEl.textContent = "Could not load live data (API limit). Refresh in a minute.";
+        statusEl.textContent = "GitHub API limit or network issue. Refresh in a minute.";
         console.error(err);
       }
     }
 
-    function renderHeatmap(countsByDate) {
-      const grid = document.getElementById("heatmapGrid");
-      const tooltip = document.getElementById("heatmapTooltip");
-      grid.innerHTML = "";
-      const totalCells = 36 * 7;
-      const endDate = new Date();
-      const startDate = new Date();
-      startDate.setDate(endDate.getDate() - (totalCells - 1));
+    function rebuildMonthDropdown() {
+      const filteredMonths = Array.from(new Set(
+        problems
+          .filter(p => activeYear === "ALL" || p.month.startsWith(activeYear + "-"))
+          .map(p => p.month)
+      )).sort().reverse();
 
-      for (let i = 0; i < totalCells; i++) {
-        const d = new Date(startDate);
-        d.setDate(startDate.getDate() + i);
-        const iso = d.toISOString().slice(0, 10);
-        const count = countsByDate[iso] || 0;
+      if (activeMonth !== "ALL" && !filteredMonths.includes(activeMonth)) {
+        activeMonth = "ALL";
+      }
 
-        let level = 0;
-        if (count >= 4) level = 4;
-        else if (count === 3) level = 3;
-        else if (count === 2) level = 2;
-        else if (count === 1) level = 1;
+      monthSelect.innerHTML = `<option value="ALL">All Months</option>` +
+        filteredMonths.map(m => `<option value="${m}">${monthLabel(m)} (${m})</option>`).join("");
+      monthSelect.value = activeMonth;
+    }
 
-        const cell = document.createElement("div");
-        cell.className = `cell${level ? " l" + level : ""}`;
-        cell.addEventListener("mouseenter", () => {
-          tooltip.textContent = `${iso}: ${count} commit${count === 1 ? "" : "s"}`;
-        });
-        grid.appendChild(cell);
+    function renderMonthHeatmap(countsByDate) {
+      const container = document.getElementById("monthsRow");
+      container.innerHTML = "";
+
+      const now = new Date();
+      for (let offset = 11; offset >= 0; offset--) {
+        const ref = new Date(now.getFullYear(), now.getMonth() - offset, 1);
+        const year = ref.getFullYear();
+        const monthIndex = ref.getMonth();
+        const daysInMonth = new Date(year, monthIndex + 1, 0).getDate();
+        const ym = `${year}-${String(monthIndex + 1).padStart(2, "0")}`;
+
+        let monthCommits = 0;
+        const box = document.createElement("div");
+        box.className = "month-box";
+
+        const grid = document.createElement("div");
+        grid.className = "month-grid";
+
+        for (let day = 1; day <= daysInMonth; day++) {
+          const iso = `${ym}-${String(day).padStart(2, "0")}`;
+          const count = countsByDate[iso] || 0;
+          monthCommits += count;
+
+          let level = 0;
+          if (count >= 4) level = 4;
+          else if (count === 3) level = 3;
+          else if (count === 2) level = 2;
+          else if (count === 1) level = 1;
+
+          const cell = document.createElement("div");
+          cell.className = `cell${level ? " l" + level : ""}`;
+          cell.addEventListener("mouseenter", () => {
+            tooltip.textContent = `${iso} (${monthLabel(ym)}): ${count} commit${count === 1 ? "" : "s"}`;
+          });
+          grid.appendChild(cell);
+        }
+
+        const title = document.createElement("div");
+        title.className = "month-title";
+        title.innerHTML = `<span>${monthLabel(ym)}</span><span class="month-count">${monthCommits}</span>`;
+
+        box.appendChild(title);
+        box.appendChild(grid);
+        container.appendChild(box);
       }
     }
 
@@ -302,18 +385,25 @@
       const q = searchInput.value.trim().toLowerCase();
       const rows = problems.filter(p => {
         const matchLang = activeLang === "ALL" || p.lang === activeLang;
-        const matchQuery = !q || p.id.includes(q) || p.title.toLowerCase().includes(q) || p.folder.toLowerCase().includes(q);
-        return matchLang && matchQuery;
+        const matchYear = activeYear === "ALL" || p.month.startsWith(activeYear + "-");
+        const matchMonth = activeMonth === "ALL" || p.month === activeMonth;
+        const matchQuery = !q ||
+          p.id.includes(q) ||
+          p.title.toLowerCase().includes(q) ||
+          p.month.includes(q) ||
+          p.folder.toLowerCase().includes(q);
+        return matchLang && matchYear && matchMonth && matchQuery;
       });
 
       tbody.innerHTML = rows.map(p => `
         <tr>
+          <td>${monthLabel(p.month)}</td>
           <td>${p.id}</td>
           <td>${p.title}</td>
           <td><span class="badge lang-${p.lang}">${p.lang}</span></td>
           <td><a href="${REPO_TREE_BASE}${encodeURI(p.folder)}" target="_blank" rel="noreferrer">${p.folder}</a></td>
         </tr>
-      `).join("") || `<tr><td colspan="4" class="subtitle">No matching problems found.</td></tr>`;
+      `).join("") || `<tr><td colspan="5" class="subtitle">No matching problems found.</td></tr>`;
     }
 
     document.querySelectorAll(".btn[data-lang]").forEach(btn => {
@@ -325,8 +415,19 @@
       });
     });
 
+    yearSelect.addEventListener("change", () => {
+      activeYear = yearSelect.value;
+      rebuildMonthDropdown();
+      renderTable();
+    });
+
+    monthSelect.addEventListener("change", () => {
+      activeMonth = monthSelect.value;
+      renderTable();
+    });
+
     searchInput.addEventListener("input", renderTable);
-    loadRepoData();
+    loadData();
   </script>
 </body>
 </html>
