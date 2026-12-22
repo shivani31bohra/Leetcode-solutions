@@ -28,4 +28,16 @@
 | ------- |
 | [0584-find-customer-referee](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0584-find-customer-referee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/1757-recyclable-and-low-fat-products) |
+## Array
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0189-rotate-array) |
+## Math
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0189-rotate-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
