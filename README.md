@@ -49,3 +49,11 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 
 ### LeetCode Topics
 *(Keep your auto-generated LeetHub Topics table below this line)*
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0009-palindrome-number) |
+<!---LeetCode Topics End-->
