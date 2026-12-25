@@ -56,4 +56,12 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0009-palindrome-number) |
+## Array
+|  |
+| ------- |
+| [0031-next-permutation](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0031-next-permutation) |
+## Two Pointers
+|  |
+| ------- |
+| [0031-next-permutation](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0031-next-permutation) |
 <!---LeetCode Topics End-->
