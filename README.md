@@ -61,6 +61,7 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 | ------- |
 | [0031-next-permutation](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0031-next-permutation) |
 | [0217-contains-duplicate](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 ## Two Pointers
@@ -76,4 +77,8 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0217-contains-duplicate) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
