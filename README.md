@@ -60,8 +60,10 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0031-next-permutation) |
+| [0283-move-zeroes](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0283-move-zeroes) |
 ## Two Pointers
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0031-next-permutation) |
+| [0283-move-zeroes](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
