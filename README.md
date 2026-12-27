@@ -56,11 +56,13 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0189-rotate-array) |
 ## Array
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0075-sort-colors) |
+| [0189-rotate-array](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0283-move-zeroes) |
@@ -70,6 +72,7 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 | ------- |
 | [0031-next-permutation](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0075-sort-colors) |
+| [0189-rotate-array](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
