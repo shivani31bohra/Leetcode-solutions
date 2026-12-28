@@ -139,4 +139,9 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0796-rotate-string](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0796-rotate-string) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
