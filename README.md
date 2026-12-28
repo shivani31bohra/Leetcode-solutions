@@ -85,12 +85,14 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0268-missing-number) |
 ## Prefix Sum
 |  |
@@ -133,4 +135,8 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0042-trapping-rain-water) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
