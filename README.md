@@ -58,6 +58,7 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 | [0009-palindrome-number](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0268-missing-number) |
+| [0509-fibonacci-number](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0509-fibonacci-number) |
 ## Array
 |  |
 | ------- |
@@ -123,6 +124,7 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 | ------- |
 | [0042-trapping-rain-water](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0053-maximum-subarray) |
+| [0509-fibonacci-number](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0509-fibonacci-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -166,9 +168,14 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0206-reverse-linked-list) |
+| [0509-fibonacci-number](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0509-fibonacci-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
