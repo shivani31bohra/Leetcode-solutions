@@ -1,20 +1,16 @@
+import java.util.Arrays;
+
 class Solution {
     public int fib(int n) {
-        // Store -1 as an "uncomputed" sentinel so 0 is still a valid cached result.
-        int[] memo = new int[n + 1];
-        java.util.Arrays.fill(memo, -1);
-        return dfs(n, memo);
+        int[] dp = new int[n + 1];
+        Arrays.fill(dp, -1); // -1 means not computed yet
+        return solve(n, dp);
     }
 
-    private int dfs(int n, int[] memo) {
-        if (n <= 1) {
-            return n; // Base cases: F(0) = 0, F(1) = 1
-        }
-        if (memo[n] != -1) {
-            return memo[n]; // Reuse cached subproblem result
-        }
+    private int solve(int n, int[] dp) {
+        if (n <= 1) return n; // Base cases: F(0) = 0, F(1) = 1
+        if (dp[n] != -1) return dp[n]; // Reuse cached answer
 
-        memo[n] = dfs(n - 1, memo) + dfs(n - 2, memo);
-        return memo[n];
+        return dp[n] = solve(n - 1, dp) + solve(n - 2, dp);
     }
 }
