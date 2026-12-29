@@ -144,4 +144,12 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0796-rotate-string) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
