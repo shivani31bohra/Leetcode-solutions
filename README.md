@@ -159,6 +159,7 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0021-merge-two-sorted-lists](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0092-reverse-linked-list-ii](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
@@ -170,6 +171,7 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0509-fibonacci-number) |
 ## Floyd's Cycle Finding Algorithm
