@@ -142,6 +142,7 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
@@ -151,6 +152,7 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0796-rotate-string](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0796-rotate-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -188,4 +190,8 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0509-fibonacci-number) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
