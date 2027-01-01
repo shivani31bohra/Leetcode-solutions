@@ -70,6 +70,7 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 | [0128-longest-consecutive-sequence](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0189-rotate-array](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0283-move-zeroes) |
@@ -96,6 +97,7 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 | [0142-linked-list-cycle-ii](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0268-missing-number) |
 ## Sorting
@@ -103,6 +105,7 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 | ------- |
 | [0075-sort-colors](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0268-missing-number) |
 ## Prefix Sum
@@ -194,4 +197,12 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0020-valid-parentheses) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
