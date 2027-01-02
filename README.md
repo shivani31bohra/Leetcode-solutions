@@ -75,6 +75,7 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 | [0268-missing-number](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0485-max-consecutive-ones) |
+| [0735-asteroid-collision](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0735-asteroid-collision) |
 ## Two Pointers
 |  |
 | ------- |
@@ -148,6 +149,7 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 | ------- |
 | [0020-valid-parentheses](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0042-trapping-rain-water) |
+| [0735-asteroid-collision](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/1544-make-the-string-great) |
@@ -213,5 +215,6 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
