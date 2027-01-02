@@ -150,6 +150,7 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 | [0042-trapping-rain-water](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0844-backspace-string-compare](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1544-make-the-string-great](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/1544-make-the-string-great) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -162,6 +163,7 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 | [0796-rotate-string](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0796-rotate-string) |
 | [0844-backspace-string-compare](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1544-make-the-string-great](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/1544-make-the-string-great) |
 ## String Matching
 |  |
 | ------- |
