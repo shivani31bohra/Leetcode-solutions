@@ -87,6 +87,7 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 | [0160-intersection-of-two-linked-lists](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0283-move-zeroes) |
+| [0844-backspace-string-compare](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Hash Table
@@ -147,6 +148,7 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 | ------- |
 | [0020-valid-parentheses](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0042-trapping-rain-water) |
+| [0844-backspace-string-compare](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
 |  |
@@ -158,6 +160,7 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 | [0020-valid-parentheses](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0796-rotate-string](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0796-rotate-string) |
+| [0844-backspace-string-compare](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## String Matching
 |  |
@@ -205,4 +208,8 @@ My daily LeetCode practice solutions with problem descriptions and time/space co
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0229-majority-element-ii) |
+## Simulation
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/shivani31bohra/Leetcode-solutions/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
